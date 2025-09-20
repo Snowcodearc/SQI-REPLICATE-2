@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Poppins', 'Helvetica', 'Arial', 'Lucida', 'sans-serif';
+}
+/*  */
+section{
+    justify-items: center; 
+}
+/*  */
+.Container-2{
+    display: flex;
+    margin: 0 56px 0 56px;
+    padding: 22px 0 30px 0;
+    gap: 40px;
+    align-content: center;
+}
+/*  */
+.Container-2 strong h4 p{
+    color: #6a6969;
+}
+/*  */
+.NDC{
+    margin: 0 0 30px 0;
+    padding: 0 0 30px 0;
+    
+}
+/*  */
+.NDC h4{
+    font-size: 16px;
+    font-weight: 700;
+    color: #333333;
+}
+/*  */
+.NDC strong{
+    font-size: 14px;
+    font-weight: 700;
+}
+/*  */
+.NDC p{
+    font-size: 14px;
+    font-weight: 500;
+    display: inline;
+}
+/*  */
+.PDC{
+    margin: 0 0 30px 0;
+    padding: 0 0 30px 0;
+    
+}
+/*  */
+.PDC h4{
+    font-size: 16px;
+    font-weight: 700;
+    color: #333333;
+}
+/*  */
+.PDC strong{
+    font-size: 14px;
+    font-weight: 700;
+}
+/*  */
+.PDC p{
+    font-size: 14px;
+    font-weight: 500;
+    display: inline;
+}
+/*  */
+.CP{
+    margin: 0 0 30px 0;
+    padding: 0 0 30px 0; 
+}
+/*  */
+.CP h4{
+    font-size: 16px;
+    font-weight: 700;
+    color: #333333;
+}
+/*  */
+.CP strong{
+    font-size: 14px;
+    font-weight: 700;
+}
+/*  */
+.CP p{
+    font-size: 14px;
+    font-weight: 500;
+    display: inline;
+}
+/*  */
+hr{
+    width: 90%;
+   border: 0.5px solid#a2d6f9;
+}
+/*  */
